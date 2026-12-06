@@ -2,6 +2,15 @@
 
 Готовые dotfiles, темы GTK3/GTK4 (Libadwaita), кастомная тема GNOME Shell (`SimpleDark`), дамп настроек `dconf` и автоматический скрипт установки `install.sh` для **EndeavourOS (Arch Linux) + GNOME (Wayland)**.
 
+![SimpleDark Desktop Preview](assets/preview.jpg)
+> *Визуальный макет (Preview Mockup) целевого вида рабочего стола `SimpleDark`.*
+
+---
+
+## Цветовая палитра
+
+![SimpleDark Color Palette](assets/palette.png)
+
 ---
 
 ## Что входит в сборку
@@ -35,7 +44,7 @@ cd endeavouros-gnome-rice
 
 ### 2. (Если переносил файлы с Windows вручную) Очистка CRLF
 
-Если репозиторий клонирован через `git clone`, этот шаг обычно не нужен, но для надёжности можно выполнить:
+Если репозиторий клонирован через `git clone`, этот шаг обычно не нужен (в репо настроен `.gitattributes` с `eol=lf`), но для надёжности можно выполнить:
 
 ```bash
 find . -type f \( -name "*.sh" -o -name "*.css" -o -name "*.toml" -o -name "*.jsonc" -o -name "*.dconf" -o -name "config" -o -name ".zshrc" \) -exec sed -i 's/\r$//' {} +
@@ -56,7 +65,7 @@ chmod +x install.sh
 
 1. **Перезайди в сессию GNOME** (выйди из системы и войди снова, либо перезагрузи ПК), чтобы Wayland-сессия подхватила все расширения и тему `SimpleDark`.
 2. **Установи обои:** выбери тёмные обои (например, вечерний/морской пейзаж) в *Настройки → Внешний вид*.
-3. **Картинка для Fastfetch:** положи любое изображение (например, кота в шарфе) по пути:
+3. **Картинка для Fastfetch:** положи любое изображение по пути:
    ```text
    ~/.config/fastfetch/avatar.png
    ```
@@ -65,6 +74,15 @@ chmod +x install.sh
    ```bash
    gnome-extensions list --enabled
    ```
+
+---
+
+## Как безопасно протестировать без установки Linux на диск
+
+Если хочешь проверить райс вживую прямо из-под Windows, не трогая свои диски:
+1. Установи **VirtualBox** или **VMware Workstation Player**.
+2. Скачай образ **EndeavourOS ISO** и создай виртуальную машину (4+ ГБ ОЗУ, 25+ ГБ виртуального диска, включи 3D-ускорение).
+3. Установи EndeavourOS с окружением **GNOME** внутри VM, открой терминал и запусти `git clone` + `./install.sh` — после перезахода в сессию можно сделать живой скриншот и заменить `assets/preview.jpg`.
 
 ---
 
