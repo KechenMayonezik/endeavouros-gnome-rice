@@ -1,0 +1,50 @@
+# ============================================================================
+# Starship Prompt — Two-Line Rounded Bracket Style (Matches Screenshot)
+# ============================================================================
+
+"$schema" = 'https://starship.rs/config-schema.json'
+
+add_newline = true
+
+format = """
+[╭─ ](fg:#6e7378)$os$directory$git_branch$git_status
+[╰─](fg:#6e7378)$character"""
+
+right_format = """$time"""
+
+[os]
+disabled = false
+style = "fg:#d4d4d4"
+format = "[$symbol ]($style)"
+
+[os.symbols]
+Arch = ""
+EndeavourOS = ""
+Linux = ""
+
+[directory]
+style = "fg:#9aa6ad"
+home_symbol = " ~"
+truncation_length = 3
+truncation_symbol = "…/"
+format = "[$path]($style) "
+
+[git_branch]
+symbol = " "
+style = "fg:#789090"
+format = "[$symbol$branch]($style) "
+
+[git_status]
+style = "fg:#9aa078"
+format = '([$all_status$ahead_behind]($style) )'
+
+[time]
+disabled = false
+time_format = "%I:%M:%S %p"
+style = "fg:#6e8c84"
+format = "[ $time]($style)"
+
+[character]
+success_symbol = "[)](fg:#9aa078)"
+error_symbol = "[)](fg:#cc6666)"
+vimcmd_symbol = "[)](fg:#789090)"

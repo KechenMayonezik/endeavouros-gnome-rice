@@ -1,0 +1,62 @@
+# ============================================================================
+# Ghostty Configuration — EndeavourOS GNOME Rice (SimpleDark)
+# ============================================================================
+
+# Typography
+font-family = JetBrainsMono Nerd Font
+font-size = 11
+font-thicken = false
+
+# Window & GTK4 / Libadwaita Appearance
+window-decoration = true
+gtk-titlebar = true
+gtk-adwaita = true
+gtk-tabs-location = top
+gtk-wide-tabs = false
+window-theme = dark
+window-padding-x = 14
+window-padding-y = 10
+window-padding-balance = true
+window-save-state = always
+confirm-close-surface = false
+
+# Transparency
+background-opacity = 0.94
+
+# Cursor
+cursor-style = bar
+cursor-style-blink = true
+mouse-hide-while-typing = true
+
+# Core Palette (Sampled from Screenshot)
+background = #1c1c1e
+foreground = #d4d4d4
+cursor-color = #88a0a0
+cursor-text = #1c1c1e
+selection-background = #384446
+selection-foreground = #e6e6e8
+
+# Normal ANSI Colors (0-7) — Muted Slate / Olive / Sage
+palette = 0=#262629
+palette = 1=#cc6666
+palette = 2=#8f9e72
+palette = 3=#c4a96e
+palette = 4=#6f8696
+palette = 5=#9a869c
+palette = 6=#789090
+palette = 7=#c8c8cc
+
+# Bright ANSI Colors (8-15)
+palette = 8=#5c6066
+palette = 9=#de7878
+palette = 10=#a3b384
+palette = 11=#d6bd80
+palette = 12=#849eb0
+palette = 13=#b09ab2
+palette = 14=#8ca6a6
+palette = 15=#e6e6e8
+
+# Shell Integration
+shell-integration = zsh
+shell-integration-features = cursor,sudo,title
+copy-on-select = clipboard

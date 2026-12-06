@@ -1,0 +1,103 @@
+/* ==========================================================================
+ * EndeavourOS GNOME Rice — GTK3 Color & Surface Overrides
+ * Palette: Matte Slate Charcoal (#1c1c1e / #202022 / #789090)
+ * ========================================================================== */
+
+@define-color theme_bg_color #1c1c1e;
+@define-color theme_fg_color #e6e6e8;
+@define-color theme_base_color #18181a;
+@define-color theme_text_color #e6e6e8;
+@define-color theme_selected_bg_color #789090;
+@define-color theme_selected_fg_color #121415;
+@define-color insensitive_bg_color #1e1e20;
+@define-color insensitive_fg_color #72767c;
+@define-color insensitive_base_color #1a1a1c;
+@define-color theme_unfocused_bg_color #1c1c1e;
+@define-color theme_unfocused_fg_color #a0a4aa;
+@define-color theme_unfocused_base_color #18181a;
+@define-color theme_unfocused_text_color #b8bcc2;
+@define-color theme_unfocused_selected_bg_color #4d5e5e;
+@define-color theme_unfocused_selected_fg_color #e6e6e8;
+@define-color borders #323236;
+@define-color unfocused_borders #28282c;
+@define-color warning_color #d4a656;
+@define-color error_color #e06c65;
+@define-color success_color #89a878;
+
+/* Headerbar & Window Decorations */
+headerbar,
+.titlebar {
+    background-color: #202022;
+    background-image: none;
+    color: #e6e6e8;
+    border-bottom: 1px solid #2b2b2f;
+    box-shadow: none;
+    min-height: 36px;
+}
+
+headerbar:backdrop,
+.titlebar:backdrop {
+    background-color: #1c1c1e;
+    color: #8c9196;
+}
+
+/* macOS Traffic-Light Window Controls */
+headerbar button.titlebutton,
+.titlebar button.titlebutton {
+    min-width: 13px;
+    min-height: 13px;
+    padding: 0;
+    margin: 0 4px;
+    border-radius: 9999px;
+    border: none;
+    box-shadow: none;
+    color: transparent;
+}
+
+headerbar button.titlebutton.close,
+.titlebar button.titlebutton.close {
+    background-color: #ff5f56;
+}
+
+headerbar button.titlebutton.minimize,
+.titlebar button.titlebutton.minimize {
+    background-color: #ffbd2e;
+}
+
+headerbar button.titlebutton.maximize,
+.titlebar button.titlebutton.maximize {
+    background-color: #27c93f;
+}
+
+headerbar button.titlebutton:backdrop,
+.titlebar button.titlebutton:backdrop {
+    background-color: #3a3a3e;
+}
+
+/* Menus & Popovers */
+menu,
+.menu,
+popover.background {
+    background-color: #222226;
+    color: #e6e6e8;
+    border: 1px solid #323236;
+    border-radius: 10px;
+}
+
+menuitem:hover,
+.menuitem:hover {
+    background-color: alpha(#789090, 0.25);
+    color: #ffffff;
+}
+
+/* Scrollbars */
+scrollbar slider {
+    background-color: alpha(#8c9196, 0.35);
+    border-radius: 9999px;
+    min-width: 6px;
+    min-height: 6px;
+}
+
+scrollbar slider:hover {
+    background-color: alpha(#789090, 0.65);
+}

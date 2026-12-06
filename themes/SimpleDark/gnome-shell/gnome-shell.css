@@ -1,0 +1,193 @@
+/* ==========================================================================
+ * SimpleDark — Custom GNOME Shell Theme
+ * Matches: Matte obsidian top bar (#0a0a0c), frosted dock (#242428),
+ *          and slate-teal accents (#789090).
+ * ========================================================================== */
+
+stage {
+    font-family: "Inter", "Adwaita Sans", sans-serif;
+    font-size: 9.5pt;
+    color: #e6e6e8;
+}
+
+/* Top Panel */
+#panel {
+    background-color: rgba(10, 10, 12, 0.94);
+    height: 28px;
+    font-weight: 600;
+    font-size: 9.5pt;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    box-shadow: none;
+}
+
+#panel .panel-button {
+    color: #e6e6e8;
+    border-radius: 999px;
+    margin: 2px 3px;
+    padding: 0 8px;
+    -natural-hpadding: 8px;
+    -minimum-hpadding: 5px;
+    transition-duration: 140ms;
+}
+
+#panel .panel-button:hover {
+    background-color: rgba(255, 255, 255, 0.10);
+    color: #ffffff;
+}
+
+#panel .panel-button:active,
+#panel .panel-button:checked,
+#panel .panel-button:overview {
+    background-color: rgba(120, 144, 144, 0.24);
+    color: #ffffff;
+}
+
+/* Workspace Pill Indicator */
+#panel .workspace-dot {
+    background-color: rgba(230, 230, 232, 0.45);
+    width: 5px;
+    height: 5px;
+    border-radius: 999px;
+    margin: 0 2px;
+}
+
+#panel .workspace-dot.active {
+    background-color: #e6e6e8;
+    width: 16px;
+    border-radius: 999px;
+}
+
+/* Dash to Dock — Left Floating Pill */
+#dashtodockContainer #dash .dash-background {
+    background-color: rgba(34, 34, 38, 0.84);
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    border-radius: 16px;
+    padding: 6px 4px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+}
+
+#dashtodockContainer .dash-item-container .app-well-app .overview-icon,
+#dashtodockContainer .dash-item-container .show-apps .overview-icon {
+    border-radius: 11px;
+    padding: 4px;
+    transition-duration: 140ms;
+}
+
+#dashtodockContainer .dash-item-container .app-well-app:hover .overview-icon,
+#dashtodockContainer .dash-item-container .show-apps:hover .overview-icon {
+    background-color: rgba(255, 255, 255, 0.10);
+}
+
+#dashtodockContainer .app-well-app-running-dot {
+    background-color: #e6e6e8;
+    width: 4px;
+    height: 4px;
+    border-radius: 999px;
+}
+
+/* Popover Menus & Quick Settings */
+.popup-menu-boxpointer,
+.candidate-popup-boxpointer {
+    -arrow-background-color: transparent;
+    -arrow-border-color: transparent;
+}
+
+.popup-menu-content,
+.quick-settings {
+    background-color: rgba(30, 30, 34, 0.94);
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    border-radius: 16px;
+    padding: 12px;
+    color: #e6e6e8;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.55);
+}
+
+.popup-menu-item {
+    border-radius: 9px;
+    padding: 6px 10px;
+}
+
+.popup-menu-item:hover,
+.popup-menu-item:active {
+    background-color: rgba(120, 144, 144, 0.22);
+    color: #ffffff;
+}
+
+.popup-separator-menu-item .popup-separator-menu-item-separator {
+    background-color: rgba(255, 255, 255, 0.08);
+}
+
+/* Quick Settings Toggles & Sliders */
+.quick-toggle {
+    background-color: rgba(255, 255, 255, 0.07);
+    color: #e6e6e8;
+    border-radius: 14px;
+}
+
+.quick-toggle:hover {
+    background-color: rgba(255, 255, 255, 0.12);
+}
+
+.quick-toggle:checked {
+    background-color: #789090;
+    color: #121415;
+}
+
+.quick-toggle:checked:hover {
+    background-color: #88a0a0;
+}
+
+.slider {
+    -barlevel-height: 5px;
+    -barlevel-background-color: rgba(255, 255, 255, 0.14);
+    -barlevel-active-background-color: #789090;
+    -slider-handle-radius: 7px;
+}
+
+/* Calendar & Notifications Popup */
+.datemenu-calendar-column,
+.message-list {
+    color: #e6e6e8;
+}
+
+.calendar-day-base.calendar-today {
+    background-color: #708490;
+    color: #ffffff;
+    font-weight: 700;
+    border-radius: 999px;
+}
+
+.message {
+    background-color: rgba(40, 40, 46, 0.85);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    border-radius: 12px;
+}
+
+/* OSD & App Switcher */
+.osd-window,
+.switcher-list {
+    background-color: rgba(28, 28, 32, 0.92);
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    border-radius: 14px;
+    color: #e6e6e8;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.50);
+}
+
+.switcher-list .item-box:selected {
+    background-color: rgba(120, 144, 144, 0.28);
+    border-radius: 10px;
+}
+
+/* Overview Search Entry */
+.search-entry {
+    background-color: rgba(34, 34, 38, 0.88);
+    border: 1px solid rgba(255, 255, 255, 0.10);
+    border-radius: 999px;
+    color: #e6e6e8;
+    padding: 6px 14px;
+}
+
+.search-entry:focus {
+    border-color: #789090;
+    box-shadow: 0 0 0 2px rgba(120, 144, 144, 0.25);
+}

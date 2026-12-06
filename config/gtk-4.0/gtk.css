@@ -1,0 +1,151 @@
+/* ==========================================================================
+ * EndeavourOS GNOME Rice — GTK4 / Libadwaita Styling
+ * Palette: Matte Slate Charcoal (#1c1c1e / #202022 / #789090)
+ * ========================================================================== */
+
+@define-color accent_color #789090;
+@define-color accent_bg_color #6a8282;
+@define-color accent_fg_color #ffffff;
+
+@define-color destructive_color #e06c65;
+@define-color destructive_bg_color #c95852;
+@define-color destructive_fg_color #ffffff;
+
+@define-color success_color #89a878;
+@define-color success_bg_color #6e8f5e;
+@define-color success_fg_color #ffffff;
+
+@define-color warning_color #d4a656;
+@define-color warning_bg_color #b5893e;
+@define-color warning_fg_color #141416;
+
+@define-color error_color #e06c65;
+@define-color error_bg_color #c95852;
+@define-color error_fg_color #ffffff;
+
+@define-color window_bg_color #1c1c1e;
+@define-color window_fg_color #e6e6e8;
+
+@define-color view_bg_color #18181a;
+@define-color view_fg_color #e6e6e8;
+
+@define-color headerbar_bg_color #202022;
+@define-color headerbar_fg_color #e6e6e8;
+@define-color headerbar_border_color #2e2e32;
+@define-color headerbar_backdrop_color #1c1c1e;
+@define-color headerbar_shade_color rgba(0, 0, 0, 0.36);
+@define-color headerbar_darker_shade_color rgba(0, 0, 0, 0.55);
+
+@define-color sidebar_bg_color #1e1e21;
+@define-color sidebar_fg_color #dcdce0;
+@define-color sidebar_backdrop_color #1b1b1d;
+@define-color sidebar_shade_color rgba(0, 0, 0, 0.28);
+
+@define-color secondary_sidebar_bg_color #1a1a1d;
+@define-color secondary_sidebar_fg_color #c8c8cc;
+@define-color secondary_sidebar_backdrop_color #18181a;
+@define-color secondary_sidebar_shade_color rgba(0, 0, 0, 0.25);
+
+@define-color card_bg_color #242428;
+@define-color card_fg_color #e6e6e8;
+@define-color card_shade_color rgba(0, 0, 0, 0.35);
+
+@define-color dialog_bg_color #222226;
+@define-color dialog_fg_color #e6e6e8;
+
+@define-color popover_bg_color #242428;
+@define-color popover_fg_color #e6e6e8;
+@define-color popover_shade_color rgba(0, 0, 0, 0.40);
+
+@define-color thumbnail_bg_color #222226;
+@define-color thumbnail_fg_color #e6e6e8;
+
+@define-color shade_color rgba(0, 0, 0, 0.36);
+@define-color scrollbar_outline_color rgba(255, 255, 255, 0.08);
+
+/* Window rounding & crisp hairline border */
+window.csd {
+    border-radius: 12px;
+    border: 1px solid #323236;
+}
+
+window.csd.maximized,
+window.csd.fullscreen {
+    border-radius: 0;
+    border: none;
+}
+
+/* Headerbar refinement */
+headerbar {
+    min-height: 38px;
+    padding: 0 8px;
+    box-shadow: inset 0 -1px 0 #2c2c30;
+}
+
+/* macOS Traffic-Light Window Controls for Libadwaita & Ghostty */
+windowcontrols button {
+    min-width: 13px;
+    min-height: 13px;
+    padding: 0;
+    margin: 0 4px;
+    border-radius: 9999px;
+    background-image: none;
+    box-shadow: none;
+}
+
+windowcontrols button image {
+    opacity: 0;
+    transition: opacity 120ms ease;
+    color: rgba(0, 0, 0, 0.65);
+    -gtk-icon-size: 9px;
+}
+
+windowcontrols:hover button image {
+    opacity: 1;
+}
+
+windowcontrols button.close {
+    background-color: #ff5f56;
+}
+
+windowcontrols button.minimize {
+    background-color: #ffbd2e;
+}
+
+windowcontrols button.maximize {
+    background-color: #27c93f;
+}
+
+windowcontrols button:backdrop {
+    background-color: #3c3c40;
+}
+
+/* Tab bar (Ghostty / Nautilus / Epiphany) */
+tabbar .box {
+    background-color: #1c1c1e;
+}
+
+tabbar tab {
+    background-color: transparent;
+    color: #989ca2;
+    border-radius: 8px;
+    margin: 3px 2px;
+}
+
+tabbar tab:selected {
+    background-color: #2a2a2e;
+    color: #e6e6e8;
+}
+
+/* Popover menus */
+popover.menu > contents {
+    background-color: #242428;
+    border: 1px solid #34343a;
+    border-radius: 12px;
+    padding: 4px;
+}
+
+/* Switches & Checkboxes */
+switch:checked {
+    background-color: #789090;
+}
